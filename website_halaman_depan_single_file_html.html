@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paguyuban Segaran — Kampung Kaborongan</title>
+  <meta name="description" content="Paguyuban Segaran: pengelolaan perawatan makam, santunan anggota, dan kegiatan sosial di Kampung Kaborongan, Pati." />
+  <style>
+    :root{--accent:#1565c0;--muted:#6b7280;--bg:#f7f9fc}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0;background:var(--bg);color:#111}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{background:#fff;box-shadow:0 3px 10px rgba(16,24,40,0.04);position:sticky;top:0;z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:52px;height:52px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav ul{display:flex;gap:14px;list-style:none;margin:0;padding:0}
+    nav a{color:#111;text-decoration:none;padding:8px;border-radius:6px}
+    .cta{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:20px;align-items:center;padding:36px 0}
+    .card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    h1{font-size:32px;margin:0}
+    p.lead{color:var(--muted);margin:8px 0 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .feature{padding:14px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff)}
+    section{margin-top:26px}
+    .two-col{display:grid;grid-template-columns:1fr 340px;gap:16px}
+    .news-item{border-left:4px solid var(--accent);padding:12px;background:#fff;border-radius:8px}
+    .donation{display:flex;flex-direction:column;gap:8px}
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+    button{padding:10px;border-radius:8px;border:0;background:var(--accent);color:#fff}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    footer{padding:20px 0;color:var(--muted);font-size:14px}
+
+    @media (max-width:900px){.hero{grid-template-columns:1fr} .two-col{grid-template-columns:1fr} .gallery{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:600px){nav ul{display:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">PS</div>
+        <div>
+          <div style="font-weight:700">Paguyuban Segaran</div>
+          <div style="font-size:12px;color:var(--muted)">Kampung Kaborongan — Kel. Pati Lor, Jawa Tengah</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#berita">Berita</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+      <a class="cta" href="#donasi">Donasi / Iuran</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="beranda" class="hero">
+      <div>
+        <div class="card">
+          <h1>Selamat datang di <span style="color:var(--accent)">Paguyuban Segaran</span></h1>
+          <p class="lead">Kami bergerak dalam pengelolaan dan perawatan makam serta kegiatan sosial kematian untuk warga Kampung Kaborongan. Anggota aktif memberikan iuran Rp10.000/bulan untuk santunan kematian dan pemeliharaan makam.</p>
+
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <a class="cta" href="#donasi">Cara Donasi</a>
+            <a href="#program" style="padding:8px;border-radius:8px;align-self:center;text-decoration:none">Lihat Program</a>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature card">
+            <h3 style="margin-top:0">Santunan Kematian</h3>
+            <p class="lead">Anggota yang aktif menerima santunan menurut ketentuan internal paguyuban.</p>
+          </div>
+          <div class="feature card">
+            <h3 style="margin-top:0">Perawatan Makam</h3>
+            <p class="lead">Perbaikan, pembersihan, dan pemeliharaan fasilitas makam secara berkala.</p>
+          </div>
+          <div class="feature card">
+            <h3 style="margin-top:0">Kerja Bakti</h3>
+            <p class="lead">Kegiatan gotong royong anggota RT 01 - RT 11 untuk menjaga kebersihan makam.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/420x300?text=Foto+Paguyuban+Segaran" alt="Foto Paguyuban" style="width:100%;border-radius:8px;display:block;margin-bottom:12px">
+        <div style="font-size:13px;color:var(--muted)">Dokumentasi kegiatan Paguyuban Segaran</div>
+      </div>
+    </section>
+
+    <section id="tentang">
+      <h2>Tentang Paguyuban Segaran</h2>
+      <div class="card two-col" style="margin-top:12px">
+        <div>
+          <p><strong>Paguyuban Segaran</strong> berada di wilayah Kampung Kaborongan, Kelurahan Pati Lor, Kabupaten Pati, Jawa Tengah. Kami berfokus pada pengelolaan makam, santunan kematian untuk anggota, dan kegiatan sosial terkait perawatan makam. Setiap anggota aktif memberikan <strong>iuran Rp10.000 per bulan</strong> yang digunakan untuk santunan dan perawatan.</p>
+
+          <h3>Visi & Misi</h3>
+          <ul>
+            <li>Mewujudkan makam yang rapi, layak, dan terawat.</li>
+            <li>Menyelenggarakan santunan untuk keluarga yang ditinggalkan.</li>
+            <li>Meningkatkan partisipasi warga dalam kegiatan sosial kematian.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="card">
+            <h4>Kontak Singkat</h4>
+            <p style="margin:6px 0"><strong>Sekretaris:</strong> (Nama Anda)</p>
+            <p style="margin:6px 0"><strong>Ketua:</strong> (Nama Ketua)</p>
+            <p style="margin:6px 0"><strong>Alamat:</strong> Kampung Kaborongan, Kel. Pati Lor, Pati</p>
+            <p style="margin:6px 0"><strong>Telepon:</strong> 08xx-xxxx-xxxx</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="program">
+      <h2>Program & Layanan</h2>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px">
+        <div class="card">
+          <h3>Santunan Kematian</h3>
+          <p class="lead">Ketentuan: Anggota aktif (iuran Rp10.000/bln) akan mendapatkan santunan sesuai aturan paguyuban. Pengurus akan menyalurkan bantuan administrasi dan logistik prosesi pemakaman.</p>
+        </div>
+        <div class="card">
+          <h3>Perawatan & Pemeliharaan</h3>
+          <p class="lead">Kegiatan pengecatan, pembersihan, pemangkasan, dan perbaikan fasilitas makam.</p>
+        </div>
+        <div class="card">
+          <h3>Kerja Bakti dan Sosialisasi</h3>
+          <p class="lead">Kerja bakti rutin bulanan, edukasi tentang tata cara pemeliharaan makam, dan penggalangan donasi.</p>
+        </div>
+        <div class="card">
+          <h3>Pendataan Anggota & Makam</h3>
+          <p class="lead">Database anggota dan daftar makam yang dirawat (opsional: eksport CSV untuk laporan).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="berita">
+      <h2>Berita & Kegiatan Terbaru</h2>
+      <div style="display:grid;gap:12px;margin-top:12px">
+        <div class="news-item">
+          <strong>Kerja Bakti Besar - 18 November 2025</strong>
+          <div style="font-size:13px;color:var(--muted);margin-top:6px">Bersama warga RT 01 - RT 11 membersihkan area makam dan memperbaiki akses jalan setapak.</div>
+        </div>
+        <div class="news-item">
+          <strong>Penyaluran Santunan - 5 Oktober 2025</strong>
+          <div style="font-size:13px;color:var(--muted);margin-top:6px">Penyaluran santunan kepada ahli waris anggota aktif yang meninggal dunia.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri">
+      <h2>Galeri Kegiatan</h2>
+      <div class="gallery card" style="margin-top:12px">
+        <img src="https://via.placeholder.com/400x300?text=Kerja+Bakti+1" alt="gb1">
+        <img src="https://via.placeholder.com/400x300?text=Kerja+Bakti+2" alt="gb2">
+        <img src="https://via.placeholder.com/400x300?text=Penyaluran+Santunan" alt="gb3">
+        <img src="https://via.placeholder.com/400x300?text=Pembersihan" alt="gb4">
+        <img src="https://via.placeholder.com/400x300?text=Relawan" alt="gb5">
+        <img src="https://via.placeholder.com/400x300?text=Makam" alt="gb6">
+      </div>
+    </section>
+
+    <section id="donasi">
+      <h2>Donasi & Cara Iuran</h2>
+      <div class="two-col" style="margin-top:12px">
+        <div class="card">
+          <h3>Informasi Iuran Anggota</h3>
+          <p>Besaran iuran anggota aktif: <strong>Rp10.000 / bulan</strong>. Iuran digunakan untuk santunan kematian, perawatan makam, dan operasional paguyuban.</p>
+          <h4>Rekening Donasi (Contoh)</h4>
+          <p style="margin:6px 0"><strong>Bank:</strong> Bank XYZ<br><strong>No Rek:</strong> 1234-5678-9012<br><strong>Atas Nama:</strong> Paguyuban Segaran</p>
+          <p style="font-size:13px;color:var(--muted)">Catatan: Kirim bukti transfer ke kontak pengurus agar dapat dicatat sebagai iuran/donasi.</p>
+        </div>
+
+        <div class="card">
+          <h3>Form Konfirmasi Donasi / Iuran</h3>
+          <form action="mailto:email@contoh.com" method="post" enctype="text/plain">
+            <label>Nama</label>
+            <input type="text" name="Nama" required>
+            <label>Nominal (Rp)</label>
+            <input type="text" name="Nominal" placeholder="10000">
+            <label>Tanggal Transfer</label>
+            <input type="date" name="Tanggal">
+            <label>Catatan</label>
+            <textarea name="Catatan" rows="3"></textarea>
+            <button type="submit">Kirim Konfirmasi</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2>Kontak & Lokasi</h2>
+      <div class="card" style="margin-top:12px">
+        <p><strong>Alamat:</strong> Kampung Kaborongan, Kel. Pati Lor, Kabupaten Pati, Jawa Tengah</p>
+        <p><strong>Sekretaris:</strong> (Nama Anda) • 08xx-xxxx-xxxx</p>
+        <p><strong>Ketua:</strong> (Nama Ketua)</p>
+        <p style="color:var(--muted);font-size:13px">Untuk perubahan data anggota, laporan kegiatan, atau penambahan berita/galeri, hubungi sekretariat paguyuban.</p>
+      </div>
+    </section>
+
+    <footer style="margin-top:28px">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>&copy; <span id="year"></span> Paguyuban Segaran — Semua hak cipta.</div>
+          <div style="font-size:13px;color:var(--muted)">Dibuat berdasarkan permintaan Sekretaris Paguyuban</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
